@@ -1,0 +1,15 @@
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.AssemblyInfoInputs.cache
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.AssemblyInfo.cs
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.csproj.CoreCompileInputs.cache
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\bin\Debug\net10.0\blockchain.exe
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\bin\Debug\net10.0\blockchain.deps.json
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\bin\Debug\net10.0\blockchain.runtimeconfig.json
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\bin\Debug\net10.0\blockchain.dll
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\bin\Debug\net10.0\blockchain.pdb
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.dll
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\refint\blockchain.dll
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.pdb
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.genruntimeconfig.cache
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\ref\blockchain.dll
+C:\Users\braed\OneDrive\Desktop\COSC583\blockchain_technology\blockchain\obj\Debug\net10.0\blockchain.sourcelink.json

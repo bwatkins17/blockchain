@@ -1,0 +1,1 @@
+In order to compile and run the code, cd into the directory with the bin and obj folders and execute the following command: "dotnet run". The quote is entered via command line. The code is written in the file blockchain.cs
